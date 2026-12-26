@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Checker</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <div class="card">
+
+    <h1>🔐 Password Checker</h1>
+
+    <!-- Input row -->
+    <div class="input-wrap">
+      <input type="password" id="pwInput" placeholder="Type a password...">
+      <button id="toggleBtn">Show</button>
+    </div>
+
+    <!-- ADD THIS LINE -->
+    <button id="generateBtn">⚡ Generate Strong Password</button>
+
+    <!-- Strength bar -->
+    <div class="bar-wrap">
+      <div class="bar" id="bar"></div>
+    </div>
+
+    <!-- Score number -->
+    <p id="score">Score: —</p>
+
+    <!-- Strength label -->
+    <p id="label">—</p>
+
+    <!-- Tips list -->
+    <ul id="tips"></ul>
+
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
